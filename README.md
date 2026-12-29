@@ -16,25 +16,134 @@ A recovery guide for [Private Photo & Video Vault by RingPapers](https://play.go
 | You forgot the password | [Keep any remaining access](#forgot-your-password). |
 | A backup failed or a photo is unreadable | [Keep both copies](#if-restore-fails). |
 
-## Make a separate backup
-
-1. Unlock the vault. In the main gallery, open the backup icon near **Add**. Depending on your version, it looks like a cloud or a shield. Newer versions also offer **Protection and backup** in the sliders menu.
-2. Select **Save backup**. Choose a **new file** in a folder you control, for example a dedicated folder in Documents or on an external drive. If you see **Choose a backup folder**, select a dedicated folder and then use the save button. Choosing the folder alone does not save anything.
-3. If Android asks you to sign in again after choosing the destination, unlock the vault and wait for the result. An empty or partial file can appear before the operation finishes.
-4. Copy the encrypted `.vb1` file to another device or drive. Keep the password separately. A file in Documents on the same phone can survive app removal but cannot protect you against losing the phone or a factory reset.
-5. Where available, use **Check a backup file** on the copy, with its original password. **Check vault** only tests the local vault. A past verification cannot confirm a file is still available today. If possible, restore on a second device and open a few photos, videos and notes before giving up the old phone.
-
-Backups are snapshots. Save a new one after changes. There is no automatic RingPapers cloud copy. A provider you choose may sync files under its own terms. An individual **Export a copy** creates an unencrypted file. Do not confuse it with an encrypted vault backup.
-
 ## Restore a backup
 
-Find the file in the Android file manager. Search for `.vb1` or `Vault-` in Documents, Downloads, removable drives and the cloud storage you used. If possible, work from a copy. Do not rename an unrelated file to `.vb1`.
+You need your encrypted `.vb1` file and the password you used when you saved it. A device PIN, pattern or fingerprint alone cannot open the file.
 
-- **New phone with a Restore backup button at startup** — choose the backup, enter the password used to create it, then set and confirm a password for the new vault. The original backup still needs its old password.
-- **New phone with only Create vault (including version 1.1)** — create a vault on the new phone, then follow the next step. Do not reset the existing vault on the old phone.
-- **An existing vault** — unlock it, open the backup screen and choose **Restore backup**. Select the file, unlock the current vault again if prompted, then enter the password of the backup. Existing entries are retained. For backups with albums, use version 1.1 or later.
+**What do you see on your phone?**
 
-Compare item counts, open a few items and check the local vault. A count of zero can mean that matching items were skipped. It does not prove that the local files are readable. The device PIN, pattern or fingerprint cannot open the backup on another device.
+- [Restore backup on the first screen](#new-phone)
+- [Only Create vault on the first screen, as in version 1.1](#version-11)
+- [An unlock screen or a vault that is already open](#existing-vault)
+
+These screenshots show a sample vault. Tap any image to enlarge it. The dark app screens show version 1.2. The Android file picker may look different on your phone.
+
+### New phone
+
+<table>
+<tr>
+<td width="58%" valign="middle">
+<strong>1. Start the restore</strong>
+<p>On your <strong>new phone</strong>, tap <strong>Restore backup</strong> under the “Create vault” card.</p>
+<p>Leave the app and photos on your old phone in place until you have checked everything.</p>
+</td>
+<td width="42%" align="center" valign="middle">
+<a href="screenshots/en/welcome.png"><img src="screenshots/en/welcome.png" width="310" alt="First screen with Restore backup below the Create vault card."></a>
+</td>
+</tr>
+<tr>
+<td width="58%" valign="middle">
+<strong>2. Pick your backup file</strong>
+<p>In the Android file picker, tap your <strong>.vb1 file</strong>. The example shows a backup in Downloads.</p>
+<p>Search for <code>Vault-</code> or <code>.vb1</code>. Check Documents, external drives and any cloud folders you used. Work from a copy if possible. Renaming another file does not turn it into a backup.</p>
+</td>
+<td width="42%" align="center" valign="middle">
+<a href="screenshots/en/choose.png"><img src="screenshots/en/choose.png" width="310" alt="Android shows a sample file named Vault-2026-12-29.vb1 in Downloads."></a>
+</td>
+</tr>
+<tr>
+<td width="58%" valign="middle">
+<strong>3. Fill in the three fields</strong>
+<p><strong>Top</strong> — Enter the <strong>Backup password</strong> you used when you saved this file.</p>
+<p><strong>Middle</strong> — Choose a <strong>New vault password</strong> with at least ten characters.</p>
+<p><strong>Bottom</strong> — Repeat the new password, then tap <strong>Restore backup</strong>. The original backup still needs its original password.</p>
+</td>
+<td width="42%" align="center" valign="middle">
+<a href="screenshots/en/passwords.png"><img src="screenshots/en/passwords.png" width="310" alt="The fields for Backup password, New vault password and Repeat password, in that order."></a>
+</td>
+</tr>
+<tr>
+<td width="58%" valign="middle">
+<strong>4. Check the files on the new phone</strong>
+<p>This example shows <strong>14 items added</strong>. Your count may differ. Tap <strong>Back</strong>, compare the count with your old phone and open several photos, videos and notes.</p>
+<p>Use <strong>Check vault</strong> to check local copies. Keep your old phone until you have found and opened your important files.</p>
+</td>
+<td width="42%" align="center" valign="middle">
+<a href="screenshots/en/result.png"><img src="screenshots/en/result.png" width="310" alt="Restore result with 14 items added and zero unreadable items."></a>
+</td>
+</tr>
+</table>
+
+### Version 1.1
+
+<table>
+<tr>
+<td width="58%" valign="middle">
+<strong>If you only see Create vault at first launch</strong>
+<p>Create a vault <strong>on the new phone only</strong> and remember its new password. If you already have a vault on that phone, unlock it.</p>
+<p>In the gallery, tap the <strong>cloud to the left of Add</strong>. On the Protection screen, tap <strong>Restore backup</strong> below Check vault.</p>
+<p>Choose your <code>.vb1</code> file. Unlock your current vault first if prompted. In the Restore backup window, enter the <strong>original backup password</strong> in the field marked Password.</p>
+<p>Open the photos afterwards. In this version the number of newly added copies does not tell you if earlier copies are readable.</p>
+</td>
+<td width="42%" align="center" valign="middle">
+<a href="screenshots/en/protection-1-1.png"><img src="screenshots/en/protection-1-1.png" width="195" alt="In version 1.1 the Protection screen lists Restore backup below Check vault."></a>
+</td>
+</tr>
+</table>
+
+### Existing vault
+
+You can restore a backup into a vault you already use. Existing entries are kept. For backups with albums, use version 1.1 or later. These screenshots show version 1.2.
+
+<table>
+<tr>
+<td width="58%" valign="middle">
+<strong>1. Open Protection and backup</strong>
+<p>Unlock the vault. In the gallery, tap the <strong>shield to the left of Add</strong>. You can also find Protection and backup in the sliders menu.</p>
+</td>
+<td width="42%" align="center" valign="middle">
+<a href="screenshots/en/toolbar.png"><img src="screenshots/en/toolbar.png" width="310" alt="The bottom bar of the gallery shows a shield just to the left of Add."></a>
+</td>
+</tr>
+<tr>
+<td width="58%" valign="middle">
+<strong>2. Choose Restore backup</strong>
+<p>Tap <strong>Restore backup</strong> and select your <code>.vb1</code> file as shown above. To check a file first without importing anything, tap “Check a backup file”.</p>
+</td>
+<td width="42%" align="center" valign="middle">
+<a href="screenshots/en/options.png"><img src="screenshots/en/options.png" width="310" alt="Save backup, Check a backup file and Restore backup in the backup menu."></a>
+</td>
+</tr>
+<tr>
+<td width="58%" valign="middle">
+<strong>3. Unlock again if asked</strong>
+<p>The app locks when it goes into the background. Unlock the <strong>current vault</strong> here. The app will continue the action you selected.</p>
+</td>
+<td width="42%" align="center" valign="middle">
+<a href="screenshots/en/unlock.png"><img src="screenshots/en/unlock.png" width="310" alt="The Unlock prompt for the current vault after choosing a file."></a>
+</td>
+</tr>
+<tr>
+<td width="58%" valign="middle">
+<strong>4. Enter the backup password</strong>
+<p>In the Restore backup window, enter the password you used when you saved the backup. It may be different from your current vault password.</p>
+<p>Tap <strong>Restore backup</strong> and wait for the result.</p>
+</td>
+<td width="42%" align="center" valign="middle">
+<a href="screenshots/en/old-password.png"><img src="screenshots/en/old-password.png" width="310" alt="The Restore backup dialog asks for the backup password."></a>
+</td>
+</tr>
+<tr>
+<td width="58%" valign="middle">
+<strong>5. Read the result</strong>
+<p>In this example, <strong>0 added</strong> and <strong>14 already intact</strong> means all 14 files were already present and readable. The app skipped those copies.</p>
+<p>If “Still unreadable” is above zero, keep all copies and try another backup.</p>
+</td>
+<td width="42%" align="center" valign="middle">
+<a href="screenshots/en/intact.png"><img src="screenshots/en/intact.png" width="310" alt="The result shows zero added and 14 already intact."></a>
+</td>
+</tr>
+</table>
 
 ### What do the four numbers mean?
 
@@ -49,14 +158,73 @@ If your version shows four counts after a restore, use them to check what happen
 
 The last count refers to the local vault. Do not add it to the number of items in the archive. Even if every item is readable, a photo added **after** the backup was made may still be missing.
 
+## Make a separate backup
+
+If you can still open the vault on your old phone, save a backup there before switching devices. Make a new backup after changes. There is no automatic RingPapers cloud copy.
+
+<table>
+<tr>
+<td width="58%" valign="middle">
+<strong>1. Save a new file</strong>
+<p>In the gallery, tap the shield or cloud. Tap <strong>Save backup</strong>. Pick a new filename in a dedicated folder in Documents or on an external drive.</p>
+<p>If you see “Choose a backup folder”, you can have the app remember a folder. You still need to start each backup yourself.</p>
+</td>
+<td width="42%" align="center" valign="middle">
+<a href="screenshots/en/backup.png"><img src="screenshots/en/backup.png" width="310" alt="Protection and backup with Save backup and options to check or restore a file."></a>
+</td>
+</tr>
+<tr>
+<td width="58%" valign="middle">
+<strong>2. Wait for confirmation</strong>
+<p>Unlock the vault again if prompted. In version 1.2 this message confirms the app read back the file it saved.</p>
+<p>Copy the encrypted <code>.vb1</code> file to another device or drive. Keep the password separately.</p>
+</td>
+<td width="42%" align="center" valign="middle">
+<a href="screenshots/en/saved.png"><img src="screenshots/en/saved.png" width="310" alt="The app confirms the backup was saved and read back."></a>
+</td>
+</tr>
+<tr>
+<td width="58%" valign="middle">
+<strong>3. Check your second copy</strong>
+<p>Tap <strong>Check a backup file</strong>, select the second copy and enter its original password. In this example, all 14 entries could be read.</p>
+<p>A past check cannot confirm the file is still available today. If possible, try restoring the copy on another device.</p>
+</td>
+<td width="42%" align="center" valign="middle">
+<a href="screenshots/en/verified.png"><img src="screenshots/en/verified.png" width="310" alt="The selected backup is readable and the app checked 14 items."></a>
+</td>
+</tr>
+</table>
+
+A file stored on the same phone can survive app removal but may be lost if the device goes missing or is reset. A provider you choose may sync files independently. **Export a copy** creates one unencrypted file. To back up the vault, use **Save backup**.
+
 ### What happens if I change the backup folder?
 
 **Forget folder and keep files** releases the app’s access to the folder. Earlier backups stay there until you or the storage provider delete them. You can select them again with the Android file picker. The encrypted vault in private app storage is separate from these files. Only a previously saved backup can be opened as a `.vb1` archive.
 
 ## Find missing photos
 
-- Clear the search, select **All** and **All albums**. If available, tap **Show all items**. An empty filtered view can hide existing items.
-- If your app offers **Trash**, open it in **Protection and backup**. Restore items promptly. Items moved there are excluded from new backups. The app removes expired entries when the vault opens after 30 days. Permanent deletion skips the trash. Earlier backups may still contain the item.
+<table>
+<tr>
+<td width="58%" valign="middle">
+<strong>Clear the filters</strong>
+<p>If a view looks empty, tap <strong>Show all items</strong>. If that button is missing, clear the search and select <strong>All</strong> and <strong>All albums</strong>.</p>
+</td>
+<td width="42%" align="center" valign="middle">
+<a href="screenshots/en/filter.png"><img src="screenshots/en/filter.png" width="310" alt="No matches in this view with the Show all items button."></a>
+</td>
+</tr>
+<tr>
+<td width="58%" valign="middle">
+<strong>Restore from trash</strong>
+<p>If available, open <strong>Protection and backup → Trash</strong>. Find the filename and tap <strong>Restore item</strong>.</p>
+<p>After 30 days, the app removes expired items the next time you open the vault. Permanent deletion skips trash. New backups exclude trash. Earlier backups may still contain the photo.</p>
+</td>
+<td width="42%" align="center" valign="middle">
+<a href="screenshots/en/trash.png"><img src="screenshots/en/trash.png" width="310" alt="Restore item appears above Delete permanently below the filename and removal date."></a>
+</td>
+</tr>
+</table>
+
 - If you selected a calculator, a gallery or a screen light, find that icon in the app list. Tap the lock once for the gesture hint, then double-tap or hold it as configured and sign in. The opening gallery shows separate selections before sign-in. It does not show your private vault.
 - Imports create encrypted copies. Check the original location, your phone gallery, its trash and any photo services you used. A gallery copy may still be visible outside the vault.
 
