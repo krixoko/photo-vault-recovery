@@ -34,6 +34,23 @@ Suche in der Android-Dateiverwaltung nach `.vb1` oder `Vault-`. Prüfe Dokumente
 
 Vergleiche die Anzahl der Dateien, öffne Stichproben und prüfe den lokalen Tresor. Eine Anzeige von null neuen Einträgen kann bedeuten, dass vorhandene Kopien übersprungen wurden. Das beweist nicht, dass sie lesbar sind. Die Geräte-PIN, das Muster oder der Fingerabdruck ersetzen das Passwort der Sicherung nicht.
 
+### Was bedeuten die vier Zahlen?
+
+Falls deine Version nach dem Einlesen vier Zahlen zeigt, helfen sie dir bei der Kontrolle.
+
+| Meldung | Bedeutung |
+| --- | --- |
+| Hinzugefügt | Die App hat Einträge aus der Sicherung in den Tresor übernommen. |
+| Bereits intakt | Eine passende lokale Kopie ließ sich lesen und überprüfen. Sie bleibt erhalten. |
+| Repariert | Eine lokale Kopie fehlte oder war beschädigt. Die App konnte sie aus der Sicherung wiederherstellen. |
+| Weiterhin unlesbar | Für diese lokalen Einträge hat die Sicherung keine passende lesbare Kopie geliefert. Hebe alles auf und versuche eine weitere Sicherung. |
+
+Die letzte Zahl bezieht sich auf den lokalen Tresor. Addiere sie nicht zur Zahl der Einträge im Archiv. Auch bei null unlesbaren Einträgen kann ein Foto fehlen, das erst **nach** dem Erstellen der Sicherung hinzugekommen ist.
+
+### Was bleibt beim Wechsel des Sicherungsordners erhalten?
+
+Mit **Ordnerauswahl aufheben und Dateien behalten** beendest du den Zugriff der App auf den Ordner. Frühere Sicherungen bleiben dort, bis sie manuell oder durch den Speicheranbieter gelöscht werden. Du kannst sie später wieder über die Android-Dateiauswahl öffnen. Der verschlüsselte Tresor im privaten App-Speicher ist getrennt von diesen Dateien. Nur eine vorher gespeicherte Sicherung lässt sich als `.vb1` einlesen.
+
 ## Bilder finden
 
 - Leere die Suche und wähle **Alle** und **Alle Alben**. Falls vorhanden, tippe auf **Alle Einträge anzeigen**. Ein aktiver Filter kann die Galerie leer erscheinen lassen.

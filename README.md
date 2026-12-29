@@ -36,6 +36,23 @@ Find the file in the Android file manager. Search for `.vb1` or `Vault-` in Docu
 
 Compare item counts, open a few items and check the local vault. A count of zero can mean that matching items were skipped. It does not prove that the local files are readable. The device PIN, pattern or fingerprint cannot open the backup on another device.
 
+### What do the four numbers mean?
+
+If your version shows four counts after a restore, use them to check what happened.
+
+| Result | Meaning |
+| --- | --- |
+| Added | The app imported entries from the backup into this vault. |
+| Already intact | A matching local copy passed verification. The app kept it. |
+| Repaired | A local copy was missing or damaged. The app recovered it from the backup. |
+| Still unreadable | The backup had no usable match for these local entries. Keep all copies and try another backup. |
+
+The last count refers to the local vault. Do not add it to the number of items in the archive. Even if every item is readable, a photo added **after** the backup was made may still be missing.
+
+### What happens if I change the backup folder?
+
+**Forget folder and keep files** releases the app’s access to the folder. Earlier backups stay there until you or the storage provider delete them. You can select them again with the Android file picker. The encrypted vault in private app storage is separate from these files. Only a previously saved backup can be opened as a `.vb1` archive.
+
 ## Find missing photos
 
 - Clear the search, select **All** and **All albums**. If available, tap **Show all items**. An empty filtered view can hide existing items.
